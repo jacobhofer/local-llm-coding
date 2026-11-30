@@ -1,0 +1,21 @@
+# Model weights - large binaries, not tracked here
+/models/
+
+# Upstream llama.cpp builds (not authored in this repo)
+/llama.cpp/
+/llama.cpp$a/
+
+# Separate projects with their own git history
+/agent-test/
+/repair-test/
+
+# Python environment / cache
+__pycache__/
+*.pyc
+scripts/.venv-mitm/
+
+# mitmproxy capture data - may include content from other projects
+scripts/mitm-flows/
+
+# Server logs
+*.log

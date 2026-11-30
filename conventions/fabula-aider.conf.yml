@@ -1,0 +1,10 @@
+# Repo-level aider config. Merges with the global one in ~/.aider.conf.yml,
+# which holds the model, edit-format, and other machine-wide settings.
+#
+# CONVENTIONS.md is loaded read-only into every chat so the model sees this
+# project's house rules before it writes anything. It exists because this repo
+# sets TreatWarningsAsErrors + AnalysisLevel:latest-recommended, which turns
+# analyzer *suggestions* into build failures - CA1859 broke a run that was
+# otherwise correct, and no post-hoc repair script can sensibly fix a
+# "you should have used the concrete type" opinion.
+read: CONVENTIONS.md
